@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+
+
+ <div class="max-w-lg w-full mt-[100px] ml-[500px]">
+  <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden">
+    <div class="p-8">
+      <h2 class="text-center text-3xl font-extrabold text-white">
+        Welcome
+      </h2>
+
+      <!-- FORM -->
+      <form id="loginForm" class="mt-8 space-y-6">
+
+        <!-- EMAIL -->
+        <input
+          placeholder="Email address"
+          class="w-full px-3 py-3 bg-gray-700 text-white rounded-md"
+          type="text"
+          id="email"
+          required
+        />
+
+        <!-- PASSWORD -->
+        <input
+          placeholder="Password"
+          class="w-full px-3 py-3 bg-gray-700 text-white rounded-md"
+          type="password"
+          id="password"
+          required
+        />
+
+        <!-- BUTTON -->
+        <button
+          class="w-full py-3 px-4 rounded-md text-gray-900 bg-indigo-500 hover:bg-indigo-600"
+          type="submit"
+        >
+          Sign In
+        </button>
+
+        <!-- ERROR TEXT -->
+        <p id="error" style="color:red;"></p>
+
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="login.js"></script>
+
+
+<script src="./index.js"></script>
+
+</body>
+</html>
